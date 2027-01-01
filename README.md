@@ -2,7 +2,7 @@
 ## Date: 02.12.2026
 
 ## AIM
-To develop a Django Application to store and retrieve data from a Vehicle Service Database platform using Object Relational Mapping(ORM).
+To develop a Django Application to store and retrieve data from a employee Service Database platform using Object Relational Mapping(ORM).
 
 ## DESIGN STEPS
 
@@ -60,4 +60,4 @@ class EmployeeAdmin(admin.ModelAdmin):
 
 
 ## RESULT
-Thus the program for creating vehicle service Database using ORM hss been executed successfully.
+Thus the program for creating employee service Database using ORM has been executed successfully.
